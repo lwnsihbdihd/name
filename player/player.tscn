@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://cbglslpnop3eh" path="res://icon.svg" id="1_oul6g"]
 [ext_resource type="Script" uid="uid://5hvuo5uie782" path="res://player/scripts/player.gd" id="1_rkbax"]
+[ext_resource type="Script" uid="uid://cc47hrr865g58" path="res://player/scripts/dash.gd" id="3_g1dw6"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_rkbax"]
 animations = [{
@@ -23,8 +24,12 @@ outline_size = 13
 
 [node name="Player" type="CharacterBody2D" unique_id=205563694]
 script = ExtResource("1_rkbax")
-max_speed = 300.0
+max_speed = 400.0
 acceleration = 1000.0
+decceleration = 1750.0
+dash_speed = 100.0
+dash_cooldown = 1.0
+dash_duration = 0.075
 
 [node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=660841696]
 scale = Vector2(0.25, 0.25)
@@ -40,10 +45,50 @@ zoom = Vector2(2, 2)
 position_smoothing_enabled = true
 position_smoothing_speed = 10.0
 
+[node name="Dash" type="Node2D" parent="." unique_id=1294175719]
+script = ExtResource("3_g1dw6")
+
 [node name="Velocity Text" type="Label" parent="." unique_id=835196745]
-offset_left = 39.0
-offset_top = -120.0
-offset_right = 253.0
-offset_bottom = -87.0
+offset_left = -120.0
+offset_top = 19.0
+offset_right = 94.0
+offset_bottom = 52.0
 text = "Velocity: "
 label_settings = SubResource("LabelSettings_rkbax")
+metadata/_edit_use_anchors_ = true
+
+[node name="Dash CD Text" type="Label" parent="." unique_id=1500156508]
+offset_left = -121.0
+offset_top = 46.0
+offset_right = 93.0
+offset_bottom = 79.0
+text = "Dash CD: "
+label_settings = SubResource("LabelSettings_rkbax")
+metadata/_edit_use_anchors_ = true
+
+[node name="Direction Text" type="Label" parent="." unique_id=1473971409]
+offset_left = -121.0
+offset_top = 71.0
+offset_right = 93.0
+offset_bottom = 104.0
+text = "Direction: "
+label_settings = SubResource("LabelSettings_rkbax")
+metadata/_edit_use_anchors_ = true
+
+[node name="Max X Text" type="Label" parent="." unique_id=1754699402]
+offset_left = -121.0
+offset_top = 96.0
+offset_right = 93.0
+offset_bottom = 129.0
+text = "Max X:"
+label_settings = SubResource("LabelSettings_rkbax")
+metadata/_edit_use_anchors_ = true
+
+[node name="Max Y Text" type="Label" parent="." unique_id=1652472905]
+offset_left = -121.0
+offset_top = 122.0
+offset_right = 93.0
+offset_bottom = 155.0
+text = "Max Y:"
+label_settings = SubResource("LabelSettings_rkbax")
+metadata/_edit_use_anchors_ = true
