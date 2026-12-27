@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dl5ks1lh6xii4"]
+
+[ext_resource type="Script" uid="uid://c6yaemil3ftvs" path="res://test.gd" id="1_8uh7m"]
+[ext_resource type="Texture2D" uid="uid://cbglslpnop3eh" path="res://icon.svg" id="1_37kl0"]
+
+[node name="Test" type="Node2D" unique_id=538026756]
+script = ExtResource("1_8uh7m")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1017141360]
+modulate = Color(0, 18.892157, 17.39554, 1)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_37kl0")

@@ -1,0 +1,194 @@
+[gd_scene format=3 uid="uid://d4k82ms0yk80o"]
+
+[ext_resource type="Script" uid="uid://d1noj3eb1b6cj" path="res://weapons/scripts/weapon.gd" id="1_304gn"]
+[ext_resource type="Texture2D" uid="uid://oqax63ueqwk" path="res://weapons/assets/swords-potions-shield asset.png" id="1_w1idm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y8jj2"]
+size = Vector2(6, 33)
+
+[sub_resource type="Animation" id="Animation_w1idm"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, -5)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.017453292]
+}
+
+[sub_resource type="Animation" id="Animation_304gn"]
+resource_name = "attack1"
+length = 0.9
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 5
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.06558391, 0.12428839, 0.23333333, 0.26666668, 0.3, 0.45565936, 0.53333336, 0.6666667, 0.79807615),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-12, 2.0000002), Vector2(-21, -1), Vector2(-20, -23.000002), Vector2(5.9604645e-08, -32), Vector2(20, -23), Vector2(22, -4.000001), Vector2(17.999998, -7.1525574e-07), Vector2(4.999999, 1.0000005), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:rotation")
+tracks/1/interp = 5
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.06558391, 0.12428839, 0.23333333, 0.26666668, 0.3, 0.45565936, 0.53333336, 0.6666667, 0.79807615),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, -2.1407068, -1.9015155, -0.7731808586334882, 0.16406094968746657, 0.7731808586334882, 1.8967649, 1.9840372, 0.9033072, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_asjpf"]
+resource_name = "attack2"
+length = 1.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 5
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.09793309, 0.3333333, 0.39999998, 0.507485, 0.56666666, 0.65774196, 0.7391851, 0.8, 0.8880233, 1.0432178, 1.1274436, 1.2333333, 1.3666667, 1.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(13, 31.000002), Vector2(3.0000002, -5), Vector2(1.0000001, -45), Vector2(1, -54), Vector2(1, -49), Vector2(6.999999, -46), Vector2(13.000001, -46), Vector2(17.000002, -46), Vector2(32, -44), Vector2(36.04419, -19.181274), Vector2(36.04419, -19.181274), Vector2(32, -9), Vector2(19, 0), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:rotation")
+tracks/1/interp = 5
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.09793309, 0.3333333, 0.39999998, 0.507485, 0.53333336, 0.65774196, 0.7391851, 0.8, 0.8880233, 1.0333333, 1.1, 1.1274436, 1.2333333, 1.3666667, 1.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, -0.26474214, -0.06349537, -0.0105826035, -0.034081858, -0.034081858, -0.1482181, -0.42581934, -0.6091717, 0.8655897, 1.8405132, 2.6031125, 2.6031125, 1.7291541, 0.7853981633974483, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_87cxs"]
+resource_name = "follow"
+length = 4.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 5
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(1, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 2), Vector2(0, -2)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:rotation")
+tracks/1/interp = 5
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.36666667, 0.93333334, 1.3333334, 1.7333333, 2.3333333, 2.8333333, 3.5333333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [1.58824961931484, 1.5707963267948966, 1.562069680534925, 1.5533430342749532, 1.5533430342749532, 1.5707963267948966, 1.58824961931484]
+}
+
+[sub_resource type="Animation" id="Animation_kg2df"]
+resource_name = "idle"
+length = 4.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 5
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(1, 2, 3, 4),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -3), Vector2(0, 0), Vector2(0, 3), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:rotation")
+tracks/1/interp = 5
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.017453292, 0.0, -0.01745329251994329, 0.0, 0.017453292, 0.0, -0.01745329251994329, 0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_87cxs"]
+_data = {
+&"RESET": SubResource("Animation_w1idm"),
+&"attack1": SubResource("Animation_304gn"),
+&"attack2": SubResource("Animation_asjpf"),
+&"follow": SubResource("Animation_87cxs"),
+&"idle": SubResource("Animation_kg2df")
+}
+
+[node name="Sword" type="Node2D" unique_id=730557794]
+script = ExtResource("1_304gn")
+attack_damage = 10.0
+attack_CD = 0.2
+reset_CD = 2.0
+
+[node name="Body" type="AnimatableBody2D" parent="." unique_id=1573092612]
+position = Vector2(0, -5)
+rotation = 0.017453292
+collision_layer = 2
+collision_mask = 4
+sync_to_physics = false
+metadata/_edit_group_ = true
+
+[node name="Sprite" type="Sprite2D" parent="Body" unique_id=178852173]
+texture = ExtResource("1_w1idm")
+offset = Vector2(0.5, -8)
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 32)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Body" unique_id=1694434454]
+position = Vector2(0, -8)
+shape = SubResource("RectangleShape2D_y8jj2")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Body" unique_id=1852140085]
+libraries/ = SubResource("AnimationLibrary_87cxs")
+autoplay = &"idle"
+next/idle = &"follow"
+
+[node name="Attack Reset" type="Timer" parent="." unique_id=151199940]
+
+[node name="Attack CD" type="Timer" parent="." unique_id=426854546]
+
+[connection signal="animation_finished" from="Body/AnimationPlayer" to="." method="_on_animation_finished"]
+[connection signal="timeout" from="Attack Reset" to="." method="_on_reset_timeout"]
+[connection signal="timeout" from="Attack CD" to="." method="_on_cd_timeout"]
