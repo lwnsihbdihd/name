@@ -5,9 +5,10 @@ extends Node2D
 @onready var max_duration: float = player.dash_duration
 @onready var speed: float = player.dash_speed
 
-@onready var max_x_text: Label = $"../Max X Text"
-@onready var max_y_text: Label = $"../Max Y Text"
-@onready var dash_cd_text: Label = $"../Dash CD Text"
+@onready var dash_cd_text: Label = $"../Debug Text/Dash CD Text"
+@onready var max_x_text: Label = $"../Debug Text/Max X Text"
+@onready var max_y_text: Label = $"../Debug Text/Max Y Text"
+
 
 var dashed: bool = false
 var can_dash: bool = true
@@ -40,7 +41,6 @@ func _process(delta: float) -> void:
 				dir.y = 1
 		else:
 			dir = Vector2.ZERO
-		print(dir)
 		player.velocity += speed * dir
 		if current_dur > 0:
 			current_dur -= delta
@@ -63,9 +63,8 @@ func _process(delta: float) -> void:
 	for v in v_y:
 		if abs(v) > max_v_y:
 			max_v_y = v
-	
-	max_x_text.text = "Max X Velocity: %s" % max_v_x
-	max_y_text.text = "Max Y Velocitys: %s" % max_v_y
-	dash_cd_text.text = "Dash CD: %s" % current_cd
+	max_x_text.text = "Max X Velocity: %0.2f" % max_v_x
+	max_y_text.text = "Max Y Velocity: %0.2f" % max_v_y
+	dash_cd_text.text = "Dash CD: %0.2f" % current_cd
 	v_x.clear()
 	v_y.clear()
