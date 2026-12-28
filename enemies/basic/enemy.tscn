@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://b5obmdyjnnlsc"]
+
+[ext_resource type="Texture2D" uid="uid://cbglslpnop3eh" path="res://icon.svg" id="1_4jfjv"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bvi2p"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_4jfjv")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vi28s"]
+size = Vector2(64, 64)
+
+[node name="Enemy" type="Area2D" unique_id=1013412055]
+collision_layer = 4
+collision_mask = 3
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=960014294]
+modulate = Color(18.892157, 0, 0, 1)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_bvi2p")
+animation = &"run"
+
+[node name="CollisionBox" type="CollisionShape2D" parent="." unique_id=1699175801]
+shape = SubResource("RectangleShape2D_vi28s")
