@@ -37,7 +37,7 @@ func _process(delta: float) -> void:
 	animation.play("idle", 1)
 	
 	var tween = get_tree().create_tween()
-	tween.tween_property(self, "position", pos, 0.4)
+	tween.tween_property(self, "position", pos, 0.2)
 	
 	if reset_timer > 0 and run_reset:
 		reset_timer -= delta
