@@ -1,0 +1,162 @@
+[gd_scene format=3 uid="uid://ckpv73e8isqmw"]
+
+[ext_resource type="Texture2D" uid="uid://cbglslpnop3eh" path="res://icon.svg" id="1_oul6g"]
+[ext_resource type="Script" uid="uid://5hvuo5uie782" path="res://player/scripts/player.gd" id="1_rkbax"]
+[ext_resource type="Script" uid="uid://cc47hrr865g58" path="res://player/scripts/dash.gd" id="3_g1dw6"]
+[ext_resource type="PackedScene" uid="uid://d4k82ms0yk80o" path="res://weapons/sword/sword.tscn" id="4_yw30f"]
+[ext_resource type="PackedScene" uid="uid://dl5ks1lh6xii4" path="res://test.tscn" id="5_qjkh3"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rkbax"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_oul6g")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g1dw6"]
+size = Vector2(32, 32)
+
+[sub_resource type="LabelSettings" id="LabelSettings_kg2df"]
+font_size = 13
+font_color = Color(0, 0, 0, 1)
+outline_size = 6
+
+[node name="Player" type="CharacterBody2D" unique_id=205563694]
+collision_mask = 44
+script = ExtResource("1_rkbax")
+max_speed = 400.0
+acceleration = 1000.0
+decceleration = 1750.0
+dash_speed = 100.0
+dash_cooldown = 1.0
+dash_duration = 0.075
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=660841696]
+scale = Vector2(0.25, 0.25)
+sprite_frames = SubResource("SpriteFrames_rkbax")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="CollisionBox" type="CollisionShape2D" parent="." unique_id=2092520766]
+shape = SubResource("RectangleShape2D_g1dw6")
+
+[node name="Camera" type="Camera2D" parent="." unique_id=2129795669]
+zoom = Vector2(2, 2)
+position_smoothing_enabled = true
+position_smoothing_speed = 10.0
+
+[node name="Dash" type="Node2D" parent="." unique_id=1294175719]
+script = ExtResource("3_g1dw6")
+
+[node name="Sword" parent="." unique_id=730557794 instance=ExtResource("4_yw30f")]
+position = Vector2(25, 4)
+
+[node name="Test" parent="." unique_id=538026756 instance=ExtResource("5_qjkh3")]
+position = Vector2(52, 1)
+
+[node name="Debug Text" type="Control" parent="." unique_id=646966739]
+z_index = -100
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Velocity Text" type="Label" parent="Debug Text" unique_id=835196745]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -3.025
+anchor_top = 0.47500002
+anchor_right = -3.025
+anchor_bottom = 0.47500002
+offset_right = 214.0
+offset_bottom = 19.0
+text = "Velocity: "
+label_settings = SubResource("LabelSettings_kg2df")
+metadata/_edit_use_anchors_ = true
+
+[node name="Direction Text" type="Label" parent="Debug Text" unique_id=1473971409]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -3.025
+anchor_top = 0.8
+anchor_right = -3.025
+anchor_bottom = 0.8
+offset_right = 214.0
+offset_bottom = 18.0
+text = "Direction: "
+label_settings = SubResource("LabelSettings_kg2df")
+metadata/_edit_use_anchors_ = true
+
+[node name="Dash CD Text" type="Label" parent="Debug Text" unique_id=1500156508]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -3.025
+anchor_top = 1.1930001
+anchor_right = -3.025
+anchor_bottom = 1.1930001
+offset_top = -2.7200012
+offset_right = 214.0
+offset_bottom = 15.279999
+text = "Dash CD: "
+label_settings = SubResource("LabelSettings_kg2df")
+metadata/_edit_use_anchors_ = true
+
+[node name="Max X Text" type="Label" parent="Debug Text" unique_id=1754699402]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -3.025
+anchor_top = 1.45
+anchor_right = -3.025
+anchor_bottom = 1.45
+offset_right = 214.0
+offset_bottom = 18.0
+text = "Max X:"
+label_settings = SubResource("LabelSettings_kg2df")
+metadata/_edit_use_anchors_ = true
+metadata/_edit_group_ = true
+
+[node name="Max Y Text" type="Label" parent="Debug Text" unique_id=1652472905]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -3.025
+anchor_top = 1.7750001
+anchor_right = -3.025
+anchor_bottom = 1.7750001
+offset_right = 214.0
+offset_bottom = 19.0
+text = "Max Y:"
+label_settings = SubResource("LabelSettings_kg2df")
+metadata/_edit_use_anchors_ = true
+metadata/_edit_group_ = true
+
+[node name="Attack CD Text" type="Label" parent="Debug Text" unique_id=1258723718]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -3.025
+anchor_top = 2.1
+anchor_right = -3.025
+anchor_bottom = 2.1
+offset_right = 214.0
+offset_bottom = 18.0
+text = "Attack CD:"
+label_settings = SubResource("LabelSettings_kg2df")
+metadata/_edit_use_anchors_ = true
+metadata/_edit_group_ = true
+
+[node name="Attack Reset Text" type="Label" parent="Debug Text" unique_id=1399825280]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -3.025
+anchor_top = 2.425
+anchor_right = -3.025
+anchor_bottom = 2.425
+offset_right = 214.0
+offset_bottom = 18.0
+text = "Attack Reset:"
+label_settings = SubResource("LabelSettings_kg2df")
+metadata/_edit_use_anchors_ = true
+metadata/_edit_group_ = true
