@@ -11,9 +11,13 @@ extends CharacterBody2D
 @export var dash_cooldown: float
 @export var dash_duration: float
 
+@export_category("Attacking")
+@export_group("Melee")
+@export var attack_speed: float
+@export var attack_damage: float 
+
 @onready var velocity_text: Label = $"Debug Text/Velocity Text"
 @onready var direction_text: Label = $"Debug Text/Direction Text"
-
 
 @onready var dash: Node2D = $Dash
 

@@ -53,13 +53,13 @@ position_smoothing_speed = 10.0
 script = ExtResource("3_g1dw6")
 
 [node name="Sword" parent="." unique_id=730557794 instance=ExtResource("4_yw30f")]
-top_level = true
 position = Vector2(25, 4)
 
 [node name="Test" parent="." unique_id=538026756 instance=ExtResource("5_qjkh3")]
 position = Vector2(52, 1)
 
 [node name="Debug Text" type="Control" parent="." unique_id=646966739]
+z_index = -100
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
