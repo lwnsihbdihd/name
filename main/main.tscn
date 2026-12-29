@@ -7,18 +7,18 @@
 [node name="Player" parent="." unique_id=205563694 instance=ExtResource("1_53q0u")]
 position = Vector2(645, 656)
 
-[node name="poorly done bg" type="Control" parent="." unique_id=1054444051]
+[node name="bg" type="Control" parent="." unique_id=1054444051]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="horizontal stripes" type="Control" parent="poorly done bg" unique_id=91320652]
+[node name="horizontal stripes" type="Control" parent="bg" unique_id=91320652]
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="bg17" type="ColorRect" parent="poorly done bg/horizontal stripes" unique_id=863692792]
+[node name="bg17" type="ColorRect" parent="bg/horizontal stripes" unique_id=863692792]
 z_index = -1
 layout_mode = 0
 offset_left = 1351.0
@@ -27,7 +27,7 @@ offset_right = 1387.0
 offset_bottom = 1344.0
 rotation = 1.5707964
 
-[node name="bg18" type="ColorRect" parent="poorly done bg/horizontal stripes" unique_id=1252630270]
+[node name="bg18" type="ColorRect" parent="bg/horizontal stripes" unique_id=1252630270]
 z_index = -1
 layout_mode = 0
 offset_left = 1310.0
@@ -36,7 +36,7 @@ offset_right = 1346.0
 offset_bottom = 2447.0
 rotation = 1.5707964
 
-[node name="bg19" type="ColorRect" parent="poorly done bg/horizontal stripes" unique_id=943729771]
+[node name="bg19" type="ColorRect" parent="bg/horizontal stripes" unique_id=943729771]
 z_index = -1
 layout_mode = 0
 offset_left = 1332.0
@@ -45,7 +45,7 @@ offset_right = 1368.0
 offset_bottom = 2655.0
 rotation = 1.5707964
 
-[node name="bg20" type="ColorRect" parent="poorly done bg/horizontal stripes" unique_id=927152995]
+[node name="bg20" type="ColorRect" parent="bg/horizontal stripes" unique_id=927152995]
 z_index = -1
 layout_mode = 0
 offset_left = 1311.0
@@ -54,7 +54,7 @@ offset_right = 1347.0
 offset_bottom = 2576.0
 rotation = 1.5707964
 
-[node name="bg21" type="ColorRect" parent="poorly done bg/horizontal stripes" unique_id=530694673]
+[node name="bg21" type="ColorRect" parent="bg/horizontal stripes" unique_id=530694673]
 z_index = -1
 layout_mode = 0
 offset_left = 1319.0
@@ -63,7 +63,7 @@ offset_right = 1355.0
 offset_bottom = 2508.0
 rotation = 1.5707964
 
-[node name="bg22" type="ColorRect" parent="poorly done bg/horizontal stripes" unique_id=98927055]
+[node name="bg22" type="ColorRect" parent="bg/horizontal stripes" unique_id=98927055]
 z_index = -1
 layout_mode = 0
 offset_left = 1301.0
@@ -72,7 +72,7 @@ offset_right = 1337.0
 offset_bottom = 2387.0
 rotation = 1.5707964
 
-[node name="bg23" type="ColorRect" parent="poorly done bg/horizontal stripes" unique_id=711701986]
+[node name="bg23" type="ColorRect" parent="bg/horizontal stripes" unique_id=711701986]
 z_index = -1
 layout_mode = 0
 offset_left = 1355.0
@@ -81,7 +81,7 @@ offset_right = 1391.0
 offset_bottom = 1588.0
 rotation = 1.5707964
 
-[node name="bg24" type="ColorRect" parent="poorly done bg/horizontal stripes" unique_id=80229945]
+[node name="bg24" type="ColorRect" parent="bg/horizontal stripes" unique_id=80229945]
 z_index = -1
 layout_mode = 0
 offset_left = 1313.0
@@ -90,7 +90,7 @@ offset_right = 1349.0
 offset_bottom = 2306.0
 rotation = 1.5707964
 
-[node name="bg25" type="ColorRect" parent="poorly done bg/horizontal stripes" unique_id=214808041]
+[node name="bg25" type="ColorRect" parent="bg/horizontal stripes" unique_id=214808041]
 z_index = -1
 layout_mode = 0
 offset_left = 1343.0
@@ -99,7 +99,7 @@ offset_right = 1379.0
 offset_bottom = 2188.0
 rotation = 1.5707964
 
-[node name="bg26" type="ColorRect" parent="poorly done bg/horizontal stripes" unique_id=1597069448]
+[node name="bg26" type="ColorRect" parent="bg/horizontal stripes" unique_id=1597069448]
 z_index = -1
 layout_mode = 0
 offset_left = 1393.0
@@ -108,7 +108,7 @@ offset_right = 1429.0
 offset_bottom = 1781.0
 rotation = 1.5707964
 
-[node name="bg27" type="ColorRect" parent="poorly done bg/horizontal stripes" unique_id=1160173259]
+[node name="bg27" type="ColorRect" parent="bg/horizontal stripes" unique_id=1160173259]
 z_index = -1
 layout_mode = 0
 offset_left = 1366.0
@@ -117,7 +117,7 @@ offset_right = 1402.0
 offset_bottom = 1684.0
 rotation = 1.5707964
 
-[node name="bg28" type="ColorRect" parent="poorly done bg/horizontal stripes" unique_id=842585972]
+[node name="bg28" type="ColorRect" parent="bg/horizontal stripes" unique_id=842585972]
 z_index = -1
 layout_mode = 0
 offset_left = 1325.0
@@ -126,7 +126,7 @@ offset_right = 1361.0
 offset_bottom = 2074.0
 rotation = 1.5707964
 
-[node name="bg29" type="ColorRect" parent="poorly done bg/horizontal stripes" unique_id=1302268224]
+[node name="bg29" type="ColorRect" parent="bg/horizontal stripes" unique_id=1302268224]
 z_index = -1
 layout_mode = 0
 offset_left = 1319.0
@@ -135,7 +135,7 @@ offset_right = 1355.0
 offset_bottom = 1963.0
 rotation = 1.5707964
 
-[node name="bg30" type="ColorRect" parent="poorly done bg/horizontal stripes" unique_id=1294825837]
+[node name="bg30" type="ColorRect" parent="bg/horizontal stripes" unique_id=1294825837]
 z_index = -1
 layout_mode = 0
 offset_left = 1336.0
@@ -144,7 +144,7 @@ offset_right = 1372.0
 offset_bottom = 1503.0
 rotation = 1.5707964
 
-[node name="bg31" type="ColorRect" parent="poorly done bg/horizontal stripes" unique_id=1448218241]
+[node name="bg31" type="ColorRect" parent="bg/horizontal stripes" unique_id=1448218241]
 z_index = -1
 layout_mode = 0
 offset_left = 1357.0
@@ -153,7 +153,7 @@ offset_right = 1393.0
 offset_bottom = 1877.0
 rotation = 1.5707964
 
-[node name="bg32" type="ColorRect" parent="poorly done bg/horizontal stripes" unique_id=1086375834]
+[node name="bg32" type="ColorRect" parent="bg/horizontal stripes" unique_id=1086375834]
 z_index = -1
 layout_mode = 0
 offset_left = 1337.0
@@ -162,18 +162,18 @@ offset_right = 1373.0
 offset_bottom = 1428.0
 rotation = 1.5707964
 
-[node name="vertical stripes" type="Control" parent="poorly done bg" unique_id=1036654673]
+[node name="vertical stripes" type="Control" parent="bg" unique_id=1036654673]
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="bg2" type="ColorRect" parent="poorly done bg/vertical stripes" unique_id=1236784962]
+[node name="bg2" type="ColorRect" parent="bg/vertical stripes" unique_id=1236784962]
 z_index = -1
 layout_mode = 0
 offset_right = 36.0
 offset_bottom = 1349.0
 
-[node name="bg" type="ColorRect" parent="poorly done bg/vertical stripes" unique_id=199687208]
+[node name="bg" type="ColorRect" parent="bg/vertical stripes" unique_id=199687208]
 z_index = -1
 layout_mode = 0
 offset_left = 80.0
@@ -181,7 +181,7 @@ offset_top = -7.0
 offset_right = 116.0
 offset_bottom = 1342.0
 
-[node name="bg3" type="ColorRect" parent="poorly done bg/vertical stripes" unique_id=1846716344]
+[node name="bg3" type="ColorRect" parent="bg/vertical stripes" unique_id=1846716344]
 z_index = -1
 layout_mode = 0
 offset_left = 167.0
@@ -189,7 +189,7 @@ offset_top = 3.0
 offset_right = 203.0
 offset_bottom = 1352.0
 
-[node name="bg4" type="ColorRect" parent="poorly done bg/vertical stripes" unique_id=1619350251]
+[node name="bg4" type="ColorRect" parent="bg/vertical stripes" unique_id=1619350251]
 z_index = -1
 layout_mode = 0
 offset_left = 247.0
@@ -197,7 +197,7 @@ offset_top = -4.0
 offset_right = 283.0
 offset_bottom = 1345.0
 
-[node name="bg5" type="ColorRect" parent="poorly done bg/vertical stripes" unique_id=1755972132]
+[node name="bg5" type="ColorRect" parent="bg/vertical stripes" unique_id=1755972132]
 z_index = -1
 layout_mode = 0
 offset_left = 344.0
@@ -205,7 +205,7 @@ offset_top = 13.0
 offset_right = 380.0
 offset_bottom = 1362.0
 
-[node name="bg6" type="ColorRect" parent="poorly done bg/vertical stripes" unique_id=475828229]
+[node name="bg6" type="ColorRect" parent="bg/vertical stripes" unique_id=475828229]
 z_index = -1
 layout_mode = 0
 offset_left = 424.0
@@ -213,7 +213,7 @@ offset_top = 6.0
 offset_right = 460.0
 offset_bottom = 1355.0
 
-[node name="bg7" type="ColorRect" parent="poorly done bg/vertical stripes" unique_id=279479709]
+[node name="bg7" type="ColorRect" parent="bg/vertical stripes" unique_id=279479709]
 z_index = -1
 layout_mode = 0
 offset_left = 511.0
@@ -221,7 +221,7 @@ offset_top = 16.0
 offset_right = 547.0
 offset_bottom = 1365.0
 
-[node name="bg8" type="ColorRect" parent="poorly done bg/vertical stripes" unique_id=1755249376]
+[node name="bg8" type="ColorRect" parent="bg/vertical stripes" unique_id=1755249376]
 z_index = -1
 layout_mode = 0
 offset_left = 591.0
@@ -229,7 +229,7 @@ offset_top = 9.0
 offset_right = 627.0
 offset_bottom = 1358.0
 
-[node name="bg9" type="ColorRect" parent="poorly done bg/vertical stripes" unique_id=965997857]
+[node name="bg9" type="ColorRect" parent="bg/vertical stripes" unique_id=965997857]
 z_index = -1
 layout_mode = 0
 offset_left = 668.0
@@ -237,7 +237,7 @@ offset_top = 3.0
 offset_right = 704.0
 offset_bottom = 1352.0
 
-[node name="bg10" type="ColorRect" parent="poorly done bg/vertical stripes" unique_id=100077888]
+[node name="bg10" type="ColorRect" parent="bg/vertical stripes" unique_id=100077888]
 z_index = -1
 layout_mode = 0
 offset_left = 748.0
@@ -245,7 +245,7 @@ offset_top = -4.0
 offset_right = 784.0
 offset_bottom = 1345.0
 
-[node name="bg11" type="ColorRect" parent="poorly done bg/vertical stripes" unique_id=1238603107]
+[node name="bg11" type="ColorRect" parent="bg/vertical stripes" unique_id=1238603107]
 z_index = -1
 layout_mode = 0
 offset_left = 835.0
@@ -253,7 +253,7 @@ offset_top = 6.0
 offset_right = 871.0
 offset_bottom = 1355.0
 
-[node name="bg12" type="ColorRect" parent="poorly done bg/vertical stripes" unique_id=1319453099]
+[node name="bg12" type="ColorRect" parent="bg/vertical stripes" unique_id=1319453099]
 z_index = -1
 layout_mode = 0
 offset_left = 915.0
@@ -261,7 +261,7 @@ offset_top = -1.0
 offset_right = 951.0
 offset_bottom = 1348.0
 
-[node name="bg13" type="ColorRect" parent="poorly done bg/vertical stripes" unique_id=1668813365]
+[node name="bg13" type="ColorRect" parent="bg/vertical stripes" unique_id=1668813365]
 z_index = -1
 layout_mode = 0
 offset_left = 1012.0
@@ -269,7 +269,7 @@ offset_top = 16.0
 offset_right = 1048.0
 offset_bottom = 1365.0
 
-[node name="bg14" type="ColorRect" parent="poorly done bg/vertical stripes" unique_id=1128110875]
+[node name="bg14" type="ColorRect" parent="bg/vertical stripes" unique_id=1128110875]
 z_index = -1
 layout_mode = 0
 offset_left = 1092.0
@@ -277,7 +277,7 @@ offset_top = 9.0
 offset_right = 1128.0
 offset_bottom = 1358.0
 
-[node name="bg15" type="ColorRect" parent="poorly done bg/vertical stripes" unique_id=194175328]
+[node name="bg15" type="ColorRect" parent="bg/vertical stripes" unique_id=194175328]
 z_index = -1
 layout_mode = 0
 offset_left = 1179.0
@@ -285,7 +285,7 @@ offset_top = 19.0
 offset_right = 1215.0
 offset_bottom = 1368.0
 
-[node name="bg16" type="ColorRect" parent="poorly done bg/vertical stripes" unique_id=1790174853]
+[node name="bg16" type="ColorRect" parent="bg/vertical stripes" unique_id=1790174853]
 z_index = -1
 layout_mode = 0
 offset_left = 1259.0
